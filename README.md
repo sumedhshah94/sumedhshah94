@@ -1,8 +1,8 @@
 # Hi, I'm Sumedh Shah 👋
 
-Lead Data Scientist in Dallas, TX — previously at AT&T for 10 years, now looking for senior data science / applied AI roles in music, media, and streaming (finance & fintech also genuinely of interest). MIDS from UC Berkeley School of Information, BSEE from UT Austin.
+I’m a Lead Data Scientist based in Dallas. I spent 10 years at AT&T across engineering and data science. I built an end-to-end ML model used to score cell sites for capacity planning and helped build a text-to-SQL assistant that let employees query internal data in plain English.
 
-I build applied ML that stakeholders understand, trust, and use, from problem framing through adoption.
+I’m exploring senior IC and technical lead roles in applied ML and AI, with a particular interest in music, media, and streaming. I’m also open to finance and fintech. I hold a Master of Information and Data Science from UC Berkeley and a B.S. in Electrical Engineering from UT Austin.
 
 ## Featured projects
 
