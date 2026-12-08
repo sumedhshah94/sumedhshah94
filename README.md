@@ -2,7 +2,7 @@
 
 Lead Data Scientist in Dallas, TX — previously at AT&T for 10 years, now looking for senior data science / applied AI roles in music, media, and streaming (finance & fintech also genuinely of interest). MIDS from UC Berkeley School of Information, BSEE from UT Austin.
 
-I like building models that actually ship and that stakeholders can use — applied ML, LLMs, and analytics, not just notebooks.
+I build applied ML that stakeholders understand, trust, and use, from problem framing through adoption.
 
 ## Featured projects
 
