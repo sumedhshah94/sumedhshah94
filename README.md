@@ -18,9 +18,11 @@ Fine-tuned BERT on Spotify lyrics and metadata (2000–2020) to predict Billboar
 
 Interactive Tableau dashboards on how Spotify audio features and genres changed from 1980–2020, and how hits differ from non-hits. 
 
-### 🧪 [Motivating Altruistic Behavior Through Surveys](https://github.com/drkulkarni236/W241FinalProject_AltruisticBehavior)
+### 🧪 Motivating Altruistic Behavior - Causal Inference Experiment
 
-Randomized experiment (n=300, Prolific/Qualtrics) testing whether framing a puzzle task as helping elementary and middle school students motivates altruistic behavior. Honest headline: no significant average treatment effect — and an interesting pattern underneath it.
+Randomized experiment testing whether framing a puzzle task as helping elementary and middle school students motivates altruistic behavior. Honest headline: no significant average treatment effect — and an interesting pattern underneath it.
+
+*Repository documentation and analysis updates in progress.*
 
 ## Next up
 
