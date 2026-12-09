@@ -1,6 +1,6 @@
 # Hi, I'm Sumedh Shah 👋
 
-I’m a Lead Data Scientist based in Dallas. I spent 10 years at AT&T across engineering and data science. I built an end-to-end ML model used to score cell sites for capacity planning and helped build a text-to-SQL assistant that let employees query internal data in plain English to troubleshoot market coverage more quickly.
+I’m a Lead Data Scientist based in Dallas. I spent 10 years at AT&T across engineering and data science. I built an end-to-end ML model used to score cell sites for capacity planning and I proposed and led a text-to-SQL assistant for troubleshooting market coverage, defining the query logic and overseeing testing while AI engineers implemented it.
 
 I’m exploring senior IC and technical lead roles in applied ML and AI, with a particular interest in music, media, and streaming. I’m also open to finance and fintech. I hold a Master of Information and Data Science from UC Berkeley and a B.S. in Electrical Engineering from UT Austin.
 
