@@ -8,19 +8,19 @@ I’m exploring senior IC and technical lead roles in applied ML and AI, with a 
 
 ### 🎬 [MovieMood](https://github.com/sumedhshah94/moviemood) — [try it live](https://moviemood.streamlit.app/)
 
-Movie recommendation MVP that infers your mood from a music playlist and recommends movies to match. Spotify audio features, GPT-3.5 mood scoring, cosine similarity between song and movie mood profiles. Berkeley MIDS W210 capstone, team of 5.
+Movie recommendation MVP that infers your mood from a music playlist and recommends movies to match. Spotify audio features, GPT-3.5 mood scoring, cosine similarity between song and movie mood profiles. 
 
 ### 🎵 [Predicting Top Music Hits Using BERT](https://github.com/sumedhshah94/w266_project_topmusichits)
 
-Fine-tuned BERT on Spotify lyrics and metadata (2000–2020) to predict Billboard Hot 100 hits. F1 0.36, vs. 0.04 Naive Bayes and 0.34 logistic regression — lyrics carried most of the signal. Berkeley MIDS W266, team of 3.
+Fine-tuned BERT on Spotify lyrics and metadata (2000–2020) to predict Billboard Hot 100 hits. F1 0.36, vs. 0.04 Naive Bayes and 0.34 logistic regression — lyrics carried most of the signal. 
 
 ### 📊 [Historical Trends in Popular Music](https://github.com/sumedhshah94/w209_music_visualization_project) — [live Tableau demo](https://public.tableau.com/views/w209FinalProjectCombined-HistoricalTrendsinPopularMusic/Story1)
 
-Interactive Tableau dashboards on how Spotify audio features and genres changed from 1980–2020, and how hits differ from non-hits. Berkeley MIDS W209, team of 4.
+Interactive Tableau dashboards on how Spotify audio features and genres changed from 1980–2020, and how hits differ from non-hits. 
 
 ### 🧪 [Motivating Altruistic Behavior Through Surveys](https://github.com/drkulkarni236/W241FinalProject_AltruisticBehavior)
 
-Randomized experiment (n=300, Prolific/Qualtrics) testing whether framing a puzzle task as helping elementary and middle school students motivates altruistic behavior. Berkeley MIDS W241, team of 3. Honest headline: no significant average treatment effect — and an interesting pattern underneath it.
+Randomized experiment (n=300, Prolific/Qualtrics) testing whether framing a puzzle task as helping elementary and middle school students motivates altruistic behavior. Honest headline: no significant average treatment effect — and an interesting pattern underneath it.
 
 ## Next up
 
