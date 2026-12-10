@@ -20,7 +20,7 @@ Interactive Tableau dashboards on how Spotify audio features and genres changed 
 
 ### 🧪 Motivating Altruistic Behavior - Causal Inference Experiment
 
-Randomized experiment testing whether framing a puzzle task as helping elementary and middle school students motivates altruistic behavior. Honest headline: no significant average treatment effect — and an interesting pattern underneath it.
+Randomized experiment testing whether framing a puzzle task as helping elementary and middle school students motivates altruistic behavior. No significant average treatment effect — and an interesting pattern underneath it.
 
 *Repository documentation and analysis updates in progress.*
 
